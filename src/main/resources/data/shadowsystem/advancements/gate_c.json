@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "shadowsystem:gate_key_c"
+    },
+    "title": {
+      "text": "Глава 3: Испытание рыцаря"
+    },
+    "description": {
+      "text": "Одолей Алого рыцаря во вратах C и смени класс. Совет: сначала 8-10 уровень и алмазная броня."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "shadowsystem:rank_d"
+}

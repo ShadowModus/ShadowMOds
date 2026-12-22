@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "shadowsystem:gate_key_s"
+    },
+    "title": {
+      "text": "Глава 5: Остров муравьёв"
+    },
+    "description": {
+      "text": "Убей Короля муравьёв во вратах S. Возьми армию и зелья."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "shadowsystem:arise"
+}

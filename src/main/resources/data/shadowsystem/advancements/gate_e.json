@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "shadowsystem:venom_fang"
+    },
+    "title": {
+      "text": "Глава 1: Гнездо змея"
+    },
+    "description": {
+      "text": "Переживи врата E и убей Ядовитого змея. Дальше: качайся и скрафти ключ C."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "shadowsystem:root"
+}

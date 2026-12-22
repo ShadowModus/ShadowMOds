@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+[[mods]]
+modId="shadowsystem"
+version="1.0.0"
+displayName="Shadow System"
+description="Personal fan mod: system, gates, shadows."
