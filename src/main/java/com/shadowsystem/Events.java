@@ -16,8 +16,8 @@ import net.minecraftforge.fml.common.Mod;
 
 @Mod.EventBusSubscriber(modid = ShadowSystem.ID)
 public class Events {
-    private static final int KILLS = 10;
-    private static final int RUN = 1000;
+    static final int KILLS = 10;
+    static final int RUN = 1000;
 
     @SubscribeEvent
     public static void onLogin(PlayerEvent.PlayerLoggedInEvent e) {
@@ -30,7 +30,7 @@ public class Events {
             d.putInt("level", 1);
             d.putLong("day", day(p));
             Gates.give(p, new ItemStack(ShadowSystem.KEY_E.get()));
-            Hunter.say(p, "Ты стал Игроком. Задания: кнопка L. Статус: /system");
+            Hunter.say(p, "Ты стал Игроком. Задания: кнопка L. Окно Системы: клавиша K");
             Hunter.grant(p, "root");
         }
     }

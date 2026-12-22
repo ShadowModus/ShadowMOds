@@ -4,5 +4,6 @@
   "item.shadowsystem.gate_key_c": "Ключ врат (C)",
   "item.shadowsystem.gate_key_s": "Ключ врат (S)",
   "item.shadowsystem.venom_fang": "Ядовитый клык",
-  "itemGroup.shadowsystem": "Система"
+  "itemGroup.shadowsystem": "Система",
+  "key.shadowsystem.open": "Open System"
 }

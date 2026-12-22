@@ -63,6 +63,16 @@ public final class Hunter {
         if (level >= 30) grant(p, "rank_s");
     }
 
+    public static boolean spend(ServerPlayerEntity p, String key, int n) {
+        CompoundNBT d = data(p);
+        n = Math.min(n, d.getInt("points"));
+        if (n <= 0) return false;
+        d.putInt("points", d.getInt("points") - n);
+        d.putInt(key, d.getInt(key) + n);
+        applyStats(p);
+        return true;
+    }
+
     public static void grant(ServerPlayerEntity p, String name) {
         Advancement adv = p.server.getAdvancements().getAdvancement(new ResourceLocation(ShadowSystem.ID, name));
         if (adv != null) p.getAdvancements().award(adv, "done");

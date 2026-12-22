@@ -17,12 +17,16 @@ public final class Shadows {
                 w -> w.isAlive() && w.getPersistentData().getBoolean("sl_shadow") && w.isOwnedBy(p));
     }
 
+    public static int count(ServerPlayerEntity p) { return list(p).size(); }
+
+    public static int limit(ServerPlayerEntity p) { return Math.min(8, 1 + Hunter.level(p) / 5); }
+
     public static void arise(ServerPlayerEntity p) {
         if (!Hunter.data(p).getBoolean("monarch")) {
             Hunter.say(p, "Навык закрыт. Пройди врата ранга C.");
             return;
         }
-        int limit = Math.min(8, 1 + Hunter.level(p) / 5);
+        int limit = limit(p);
         int have = list(p).size();
         if (have >= limit) {
             Hunter.say(p, "Армия полна: " + have + "/" + limit);
