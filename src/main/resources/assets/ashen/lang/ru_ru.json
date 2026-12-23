@@ -1,0 +1,11 @@
+{
+  "entity.ashen.ash_warden": "Ортвин, Пепельный Страж",
+  "item.ashen.dead_bell": "Мёртвый колокол",
+  "item.ashen.heart_shard": "Осколок Сердца Пламени",
+  "key.ashen.dodge": "Перекат",
+  "category.ashen": "Пепельный Венец",
+  "message.ashen.no_space": "Здесь слишком тесно для звона",
+  "dialog.ashen.warden.intro": "Ортвин: Колокол?.. Я велел снять все колокола. Уходи, пока помнишь своё имя.",
+  "dialog.ashen.warden.phase2": "Ортвин: Нет. Я не отдам его. Пока горит хоть уголь, король жив!",
+  "dialog.ashen.warden.death": "Ортвин: Семь лет я сторожил пустой трон... Скажи сестре, что ворота открыты."
+}

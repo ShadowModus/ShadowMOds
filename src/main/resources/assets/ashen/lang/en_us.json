@@ -1,0 +1,11 @@
+{
+  "entity.ashen.ash_warden": "Ortwin, the Ashen Warden",
+  "item.ashen.dead_bell": "Dead Bell",
+  "item.ashen.heart_shard": "Shard of the Flame Heart",
+  "key.ashen.dodge": "Dodge",
+  "category.ashen": "Ashen Crown",
+  "message.ashen.no_space": "There is no room for the bell to ring here",
+  "dialog.ashen.warden.intro": "Ortwin: A bell?.. I ordered every bell taken down. Leave while you still know your name.",
+  "dialog.ashen.warden.phase2": "Ortwin: No. I will not give it up. While one coal burns, the king lives!",
+  "dialog.ashen.warden.death": "Ortwin: Seven years I guarded an empty throne... Tell my sister the gate is open."
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "ashen",
+  "version": "0.1.0",
+  "name": "Пепельный Венец",
+  "description": "Souls-like: стамина, перекат и боссы.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.ashen.AshenMod"],
+    "client": ["ru.ashen.client.AshenClient"]
+  },
+  "mixins": ["ashen.mixins.json"],
+  "depends": { "fabricloader": ">=0.14.0", "fabric": "*", "minecraft": "1.16.5" }
+}
