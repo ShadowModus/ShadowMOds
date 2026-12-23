@@ -1,6 +1,5 @@
 package com.shadowsystem;
 
-import net.minecraft.entity.EntityType;
 import net.minecraft.entity.ai.attributes.Attributes;
 import net.minecraft.entity.ai.attributes.ModifiableAttributeInstance;
 import net.minecraft.entity.passive.WolfEntity;
@@ -37,7 +36,7 @@ public final class Shadows {
             return;
         }
         ServerWorld world = p.getLevel();
-        WolfEntity wolf = EntityType.WOLF.create(world);
+        WolfEntity wolf = ModEntities.SHADOW.get().create(world);
         if (wolf == null) return;
         wolf.moveTo(p.getX(), p.getY(), p.getZ(), p.yRot, 0F);
         wolf.tame(p);

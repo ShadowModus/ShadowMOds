@@ -5,5 +5,9 @@
   "item.shadowsystem.gate_key_s": "Ключ врат (S)",
   "item.shadowsystem.venom_fang": "Ядовитый клык",
   "itemGroup.shadowsystem": "Система",
-  "key.shadowsystem.open": "Open System"
+  "key.shadowsystem.open": "Open System",
+  "entity.shadowsystem.venom_serpent": "Venom Serpent",
+  "entity.shadowsystem.crimson_knight": "Crimson Knight",
+  "entity.shadowsystem.ant_king": "Ant King",
+  "entity.shadowsystem.shadow_soldier": "Shadow Soldier"
 }

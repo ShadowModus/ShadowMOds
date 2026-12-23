@@ -33,6 +33,8 @@ public class ShadowSystem {
     public ShadowSystem() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         ITEMS.register(bus);
+        ModEntities.TYPES.register(bus);
+        bus.addListener(ModEntities::attributes);
         Network.register();
         bus.addListener((FMLClientSetupEvent e) -> e.enqueueWork(ClientSetup::register));
     }

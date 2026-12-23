@@ -31,11 +31,11 @@ public final class Gates {
         double health;
         double damage;
         if (tier == 1) {
-            minion = EntityType.ZOMBIE; boss = EntityType.SPIDER; name = "Ядовитый змей"; health = 60; damage = 5;
+            minion = EntityType.ZOMBIE; boss = ModEntities.SERPENT.get(); name = "Ядовитый змей"; health = 60; damage = 5;
         } else if (tier == 2) {
-            minion = EntityType.SKELETON; boss = EntityType.WITHER_SKELETON; name = "Алый рыцарь"; health = 150; damage = 9;
+            minion = EntityType.SKELETON; boss = ModEntities.KNIGHT.get(); name = "Алый рыцарь"; health = 150; damage = 9;
         } else {
-            minion = EntityType.HUSK; boss = EntityType.RAVAGER; name = "Король муравьёв"; health = 350; damage = 14;
+            minion = EntityType.HUSK; boss = ModEntities.ANT.get(); name = "Король муравьёв"; health = 350; damage = 14;
         }
         MobEntity chief = spawn(p, boss, tier);
         if (chief == null) {
