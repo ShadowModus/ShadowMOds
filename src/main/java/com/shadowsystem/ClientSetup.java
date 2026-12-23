@@ -18,9 +18,9 @@ public class ClientSetup {
     public static void register() {
         ClientRegistry.registerKeyBinding(OPEN_KEY);
         RenderingRegistry.registerEntityRenderingHandler(ModEntities.SERPENT.get(),
-                m -> new MobRender<>(m, new SerpentModel(), "venom_serpent", 1.5F));
+                m -> new MobRender<>(m, new SerpentModel(), "venom_serpent", 2.6F));
         RenderingRegistry.registerEntityRenderingHandler(ModEntities.KNIGHT.get(),
-                m -> new MobRender<>(m, new KnightModel(), "crimson_knight", 1.25F));
+                m -> new MobRender<>(m, new KnightModel(), "crimson_knight", 1.7F));
         RenderingRegistry.registerEntityRenderingHandler(ModEntities.ANT.get(),
                 m -> new MobRender<>(m, new AntModel(), "ant_king", 1.35F));
         RenderingRegistry.registerEntityRenderingHandler(ModEntities.SHADOW.get(),

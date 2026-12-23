@@ -14,13 +14,13 @@ public final class ModEntities {
 
     public static final RegistryObject<EntityType<VenomSerpent>> SERPENT = TYPES.register("venom_serpent",
             () -> EntityType.Builder.<VenomSerpent>of(VenomSerpent::new, EntityClassification.MONSTER)
-                    .sized(1.4F, 1.1F).build("venom_serpent"));
+                    .sized(2.8F, 4.0F).build("venom_serpent"));
     public static final RegistryObject<EntityType<CrimsonKnight>> KNIGHT = TYPES.register("crimson_knight",
             () -> EntityType.Builder.<CrimsonKnight>of(CrimsonKnight::new, EntityClassification.MONSTER)
-                    .sized(0.8F, 2.45F).build("crimson_knight"));
+                    .sized(1.3F, 3.5F).build("crimson_knight"));
     public static final RegistryObject<EntityType<AntKing>> ANT = TYPES.register("ant_king",
             () -> EntityType.Builder.<AntKing>of(AntKing::new, EntityClassification.MONSTER)
-                    .sized(0.9F, 2.6F).build("ant_king"));
+                    .sized(0.9F, 2.7F).build("ant_king"));
     public static final RegistryObject<EntityType<ShadowSoldier>> SHADOW = TYPES.register("shadow_soldier",
             () -> EntityType.Builder.<ShadowSoldier>of(ShadowSoldier::new, EntityClassification.CREATURE)
                     .sized(0.6F, 1.95F).build("shadow_soldier"));

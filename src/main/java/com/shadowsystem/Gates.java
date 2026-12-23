@@ -63,9 +63,9 @@ public final class Gates {
         ServerWorld world = p.getLevel();
         MobEntity mob = type.create(world);
         if (mob == null) return null;
-        for (int attempt = 0; attempt < 40; attempt++) {
-            double x = p.getX() + world.random.nextInt(13) - 6;
-            double z = p.getZ() + world.random.nextInt(13) - 6;
+        for (int attempt = 0; attempt < 120; attempt++) {
+            double x = p.getX() + world.random.nextInt(17) - 8;
+            double z = p.getZ() + world.random.nextInt(17) - 8;
             double y = p.getY() + world.random.nextInt(3);
             mob.moveTo(x, y, z, world.random.nextFloat() * 360F, 0F);
             if (mob.distanceToSqr(p) < 9 || !world.noCollision(mob)) continue;
