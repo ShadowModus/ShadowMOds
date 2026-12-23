@@ -3,13 +3,13 @@ package ru.ashen.world;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.entity.LootableContainerBlockEntity;
-import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.NbtCompound;
 import net.minecraft.structure.StructurePiece;
 import net.minecraft.util.math.BlockBox;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.ChunkPos;
 import net.minecraft.world.StructureWorldAccess;
-import net.minecraft.world.gen.ChunkGenerator;
+import net.minecraft.world.gen.chunk.ChunkGenerator;
 import net.minecraft.world.gen.StructureAccessor;
 import ru.ashen.AshenMod;
 
@@ -31,14 +31,14 @@ public class RuinPiece extends StructurePiece {
                 center.getX() + r, center.getY() + 18, center.getZ() + r);
     }
 
-    public RuinPiece(CompoundTag tag) {
+    public RuinPiece(NbtCompound tag) {
         super(AshenWorld.PIECE, tag);
         this.kind = tag.getInt("Kind");
         this.center = new BlockPos(tag.getInt("CX"), tag.getInt("CY"), tag.getInt("CZ"));
     }
 
     @Override
-    protected void toNbt(CompoundTag tag) {
+    protected void toNbt(NbtCompound tag) {
         tag.putInt("Kind", kind);
         tag.putInt("CX", center.getX());
         tag.putInt("CY", center.getY());
