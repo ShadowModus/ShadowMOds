@@ -34,7 +34,7 @@ public class BellItem extends Item {
         }
         world.spawnEntity(boss);
         boss.playSound(SoundEvents.BLOCK_BELL_USE, 3.0f, 0.5f);
-        user.sendMessage(new TranslatableText("dialog.ashen.warden.intro").formatted(Formatting.GOLD), false);
+        user.sendMessage(new TranslatableText("dialog.ashen.ash_warden.intro").formatted(Formatting.GOLD), false);
         user.getItemCooldownManager().set(this, 100);
         return TypedActionResult.success(stack);
     }

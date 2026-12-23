@@ -22,3 +22,7 @@ Fabric Loader для 1.16.5, в папку `mods` положить мод и Fab
 ## Локации (0.2)
 Появляются только в новых, ещё не созданных чанках: `/locate ashen:warden_gate`,
 `/locate ashen:ash_chapel`, `/locate ashen:watchtower`.
+
+## Боссы (0.3)
+Арены: `warden_gate`, `sunken_abbey`, `dead_wood`, `coal_forge`, `mirror_palace`, `throne_hall` (`/locate ashen:<имя>`).
+Алтарь в центре арены пробуждает босса. Алтарь трона требует 5 осколков Сердца в инвентаре (не в творческом режиме).

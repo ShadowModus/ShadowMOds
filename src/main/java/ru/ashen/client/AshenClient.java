@@ -11,6 +11,8 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawableHelper;
 import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;
+import net.minecraft.entity.EntityType;
+import ru.ashen.entity.AbstractBoss;
 import net.minecraft.network.PacketByteBuf;
 import org.lwjgl.glfw.GLFW;
 import ru.ashen.AshenMod;
@@ -19,9 +21,19 @@ import ru.ashen.Stamina;
 public class AshenClient implements ClientModInitializer {
     private static float stamina = Stamina.MAX;
 
+    private static <T extends AbstractBoss> void boss(EntityType<T> type, String id, int[][] parts, float scale) {
+        EntityRendererRegistry.INSTANCE.register(type,
+                (dispatcher, context) -> new BossRenderer<T>(dispatcher, id, parts, scale));
+    }
+
     @Override
     public void onInitializeClient() {
-        EntityRendererRegistry.INSTANCE.register(AshenMod.WARDEN, (dispatcher, context) -> new WardenRenderer(dispatcher));
+        boss(AshenMod.WARDEN, "ash_warden", BossSpecs.ASH_WARDEN, 1.4f);
+        boss(AshenMod.ABBESS, "abbess", BossSpecs.ABBESS, 1.2f);
+        boss(AshenMod.HUNTSMAN, "huntsman", BossSpecs.HUNTSMAN, 1.25f);
+        boss(AshenMod.SMITH, "smith", BossSpecs.SMITH, 1.5f);
+        boss(AshenMod.QUEEN, "queen", BossSpecs.QUEEN, 1.3f);
+        boss(AshenMod.KING, "king", BossSpecs.KING, 1.75f);
 
         KeyBinding dodge = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.ashen.dodge", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_R, "category.ashen"));
