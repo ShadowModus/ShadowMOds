@@ -7,5 +7,9 @@
   "message.ashen.no_space": "There is no room for the bell to ring here",
   "dialog.ashen.warden.intro": "Ortwin: A bell?.. I ordered every bell taken down. Leave while you still know your name.",
   "dialog.ashen.warden.phase2": "Ortwin: No. I will not give it up. While one coal burns, the king lives!",
-  "dialog.ashen.warden.death": "Ortwin: Seven years I guarded an empty throne... Tell my sister the gate is open."
+  "dialog.ashen.warden.death": "Ortwin: Seven years I guarded an empty throne... Tell my sister the gate is open.",
+  "block.ashen.bonfire": "Ashen Bonfire",
+  "block.ashen.bell_altar": "Gate Bell",
+  "message.ashen.rest": "You rest. You will return here",
+  "message.ashen.silent": "The bell is silent"
 }

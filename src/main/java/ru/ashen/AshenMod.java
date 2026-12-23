@@ -34,5 +34,6 @@ public class AshenMod implements ModInitializer {
     public void onInitialize() {
         FabricDefaultAttributeRegistry.register(WARDEN, WardenEntity.createWardenAttributes());
         Stamina.register();
+        ru.ashen.world.AshenWorld.register();
     }
 }
